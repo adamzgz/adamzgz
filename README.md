@@ -20,7 +20,7 @@ Full Stack Developer en Zaragoza. Llevo proyectos **end-to-end, desde greenfield
 
 ## Cómo contactarme
 
-- **LinkedIn:** [adam-boulaioune-muñoz](https://www.linkedin.com/in/adam-boulaioune-muñoz/)
+- **LinkedIn:** [adamboulaiounemunoz](https://www.linkedin.com/in/adamboulaiounemunoz/)
 - **Email:** adambdesarrollo@gmail.com
 - **Web:** [adamboulaioune.dev](https://adamboulaioune.dev)
 
